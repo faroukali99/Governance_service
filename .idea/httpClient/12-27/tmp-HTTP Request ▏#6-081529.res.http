@@ -1,0 +1,12 @@
+// Status: 200, time: 164ms, size: 3 B
+### HTTP Request ▏#6
+GET http://localhost:6000/api/governance/policies?status=ACTIVE HTTP/1.1
+content-type: application/json
+date: Sat, 27 Dec 2025 07:15:29 GMT
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+
+[]
+>> C:\Projet java\LidCoin Project\Governance_service\.idea\httpClient\12-27\HTTP Request ▏#6\2025-12-27T081529.json

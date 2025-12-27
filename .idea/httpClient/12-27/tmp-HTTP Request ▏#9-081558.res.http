@@ -1,0 +1,16 @@
+// Status: 404, time: 167ms, size: 118 B
+### HTTP Request ▏#9
+GET http://localhost:6000/api/governance/policies/1 HTTP/1.1
+content-type: application/json
+date: Sat, 27 Dec 2025 07:15:58 GMT
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+
+{
+  "status": 404,
+  "message": "Policy not found with code: 1",
+  "timestamp": "2025-12-27T08:15:58.2938497"
+}
+>> C:\Projet java\LidCoin Project\Governance_service\.idea\httpClient\12-27\HTTP Request ▏#9\2025-12-27T081558.json

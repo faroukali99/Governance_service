@@ -1,0 +1,6 @@
+// Size: 0 B
+### HTTP Request ▏#2
+GET http://localhost:6000/api/health/info HTTP/1.1
+Accept: application/json
+Content-Length: 0
+

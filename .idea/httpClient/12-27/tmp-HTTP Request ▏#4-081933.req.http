@@ -1,0 +1,16 @@
+// Size: 369 B
+### HTTP Request ▏#4
+POST http://localhost:6000/api/governance/policies HTTP/1.1
+Content-Type: application/json
+Content-Length: 369
+
+{
+  "policyCode": "POL-003",
+  "title": "Accès des utilisateurs authentifiés",
+  "description": "Politique de contrôle d'accès basée sur l'authentification",
+  "type": "ACCESS_CONTROL",
+  "priority": 2,
+  "rules": ["multi_factor_auth", "session_timeout", "password_complexity"],
+  "effectiveDate": "2025-02-01T00:00:00",
+  "expirationDate": "2026-02-01T00:00:00"
+}

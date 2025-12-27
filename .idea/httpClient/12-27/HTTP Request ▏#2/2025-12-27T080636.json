@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Policy Management",
+    "Compliance Checking",
+    "Inter-Service Communication",
+    "Audit Logging Integration"
+  ],
+  "name": "Governance Service",
+  "description": "Policy and Compliance Management Service",
+  "version": "1.0.0"
+}

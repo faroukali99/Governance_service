@@ -1,0 +1,11 @@
+// Size: 84 B
+### HTTP Request ▏#12
+POST http://localhost:6000/api/governance/policies/compliance/check HTTP/1.1
+Content-Type: application/json
+Content-Length: 84
+
+{
+  "entityId": "entity-123",
+  "entityType": "PROJECT",
+  "policyCode": "POL-001"
+}

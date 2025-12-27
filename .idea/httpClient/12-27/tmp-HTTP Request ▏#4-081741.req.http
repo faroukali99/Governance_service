@@ -1,0 +1,16 @@
+// Size: 344 B
+### HTTP Request ▏#4
+POST http://localhost:6000/api/governance/policies HTTP/1.1
+Content-Type: application/json
+Content-Length: 344
+
+{
+  "policyCode": "POL-007",
+  "title": "",
+  "description": "Politique de classification et de traitement des données selon leur criticité",
+  "type": "DATA_CLASSIFICATION",
+  "priority": 1,
+  "rules": ["label_confidential", "restrict_high_risk_data", "review_quarterly"],
+  "effectiveDate": "2025-01-15T00:00:00",
+  "expirationDate": null
+}

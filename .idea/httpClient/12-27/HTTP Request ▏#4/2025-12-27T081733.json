@@ -1,0 +1,5 @@
+{
+  "status": 500,
+  "message": "An unexpected error occurred: JSON parse error: Cannot deserialize value of type `com.example.Governance_service.domain.enums.PolicyType` from String \"DATA_CLASSIFICATION\": not one of the values accepted for Enum class: [SECURITY, OPERATIONAL, RISK_MANAGEMENT, AUDIT, DATA_PROTECTION, ACCESS_CONTROL, COMPLIANCE]",
+  "timestamp": "2025-12-27T08:17:33.3272606"
+}
