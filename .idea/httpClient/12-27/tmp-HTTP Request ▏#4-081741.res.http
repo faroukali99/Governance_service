@@ -1,0 +1,17 @@
+// Status: 500, time: 23ms, size: 403 B
+### HTTP Request ▏#4
+POST http://localhost:6000/api/governance/policies HTTP/1.1
+connection: close
+content-type: application/json
+date: Sat, 27 Dec 2025 07:17:41 GMT
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+
+{
+  "status": 500,
+  "message": "An unexpected error occurred: JSON parse error: Cannot deserialize value of type `com.example.Governance_service.domain.enums.PolicyType` from String \"DATA_CLASSIFICATION\": not one of the values accepted for Enum class: [SECURITY, OPERATIONAL, RISK_MANAGEMENT, AUDIT, DATA_PROTECTION, ACCESS_CONTROL, COMPLIANCE]",
+  "timestamp": "2025-12-27T08:17:41.5138419"
+}
+>> C:\Projet java\LidCoin Project\Governance_service\.idea\httpClient\12-27\HTTP Request ▏#4\2025-12-27T081741.json

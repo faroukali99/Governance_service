@@ -1,0 +1,32 @@
+// Status: 200, time: 143ms, size: 470 B
+### HTTP Request ▏#8
+GET http://localhost:6000/api/governance/policies?search=data HTTP/1.1
+content-type: application/json
+date: Sat, 27 Dec 2025 07:15:45 GMT
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+
+[
+  {
+    "id": 1,
+    "policyCode": "POL-001",
+    "title": "Data Protection Policy",
+    "description": "Policy for protecting sensitive data",
+    "type": "DATA_PROTECTION",
+    "status": "DRAFT",
+    "priority": 1,
+    "rules": [
+      "encrypt_at_rest",
+      "encrypt_in_transit"
+    ],
+    "effectiveDate": "2025-01-01T00:00:00",
+    "expirationDate": null,
+    "createdBy": "system",
+    "createdAt": "2025-12-27T08:07:07.918231",
+    "updatedBy": null,
+    "updatedAt": null
+  }
+]
+>> C:\Projet java\LidCoin Project\Governance_service\.idea\httpClient\12-27\HTTP Request ▏#8\2025-12-27T081545.json

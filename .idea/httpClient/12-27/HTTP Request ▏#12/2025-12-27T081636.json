@@ -1,0 +1,7 @@
+{
+  "entityId": "entity-123",
+  "policyCode": "POL-001",
+  "complianceLevel": "NOT_ASSESSED",
+  "violations": [],
+  "message": "Policy is not active"
+}

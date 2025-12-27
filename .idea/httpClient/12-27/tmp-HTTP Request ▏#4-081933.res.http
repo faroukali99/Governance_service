@@ -1,0 +1,31 @@
+// Status: 201, time: 82ms, size: 545 B
+### HTTP Request ▏#4
+POST http://localhost:6000/api/governance/policies HTTP/1.1
+content-type: application/json
+date: Sat, 27 Dec 2025 07:19:33 GMT
+transfer-encoding: chunked
+vary: Origin
+vary: Access-Control-Request-Method
+vary: Access-Control-Request-Headers
+
+{
+  "id": 2,
+  "policyCode": "POL-003",
+  "title": "Accès des utilisateurs authentifiés",
+  "description": "Politique de contrôle d'accès basée sur l'authentification",
+  "type": "ACCESS_CONTROL",
+  "status": "DRAFT",
+  "priority": 2,
+  "rules": [
+    "password_complexity",
+    "multi_factor_auth",
+    "session_timeout"
+  ],
+  "effectiveDate": "2025-02-01T00:00:00",
+  "expirationDate": "2026-02-01T00:00:00",
+  "createdBy": "system",
+  "createdAt": "2025-12-27T08:19:33.6526067",
+  "updatedBy": null,
+  "updatedAt": null
+}
+>> C:\Projet java\LidCoin Project\Governance_service\.idea\httpClient\12-27\HTTP Request ▏#4\2025-12-27T081933.json

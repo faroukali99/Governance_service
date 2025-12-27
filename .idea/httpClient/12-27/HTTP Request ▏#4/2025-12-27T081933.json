@@ -1,0 +1,20 @@
+{
+  "id": 2,
+  "policyCode": "POL-003",
+  "title": "Accès des utilisateurs authentifiés",
+  "description": "Politique de contrôle d'accès basée sur l'authentification",
+  "type": "ACCESS_CONTROL",
+  "status": "DRAFT",
+  "priority": 2,
+  "rules": [
+    "password_complexity",
+    "multi_factor_auth",
+    "session_timeout"
+  ],
+  "effectiveDate": "2025-02-01T00:00:00",
+  "expirationDate": "2026-02-01T00:00:00",
+  "createdBy": "system",
+  "createdAt": "2025-12-27T08:19:33.6526067",
+  "updatedBy": null,
+  "updatedAt": null
+}

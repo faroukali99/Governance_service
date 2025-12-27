@@ -1,0 +1,6 @@
+// Size: 0 B
+### HTTP Request ▏#9
+GET http://localhost:6000/api/governance/policies/1 HTTP/1.1
+Accept: application/json
+Content-Length: 0
+

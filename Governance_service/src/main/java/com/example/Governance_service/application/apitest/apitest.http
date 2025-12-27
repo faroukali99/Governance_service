@@ -1,0 +1,95 @@
+GET http://localhost:6000/api/health
+Accept: application/json
+###
+
+GET http://localhost:6000/api/health/info
+Accept: application/json
+###
+POST http://localhost:6000/api/governance/policies
+Content-Type: application/json
+
+{
+  "policyCode": "POL-001",
+  "title": "Data Protection Policy",
+  "description": "Policy for protecting sensitive data",
+  "type": "DATA_PROTECTION",
+  "priority": 1,
+  "rules": ["encrypt_at_rest", "encrypt_in_transit"],
+  "effectiveDate": "2025-01-01T00:00:00",
+  "expirationDate": null
+}
+###
+
+POST http://localhost:6000/api/governance/policies
+Content-Type: application/json
+
+{
+  "policyCode": "POL-003",
+  "title": "Accès des utilisateurs authentifiés",
+  "description": "Politique de contrôle d'accès basée sur l'authentification",
+  "type": "ACCESS_CONTROL",
+  "priority": 2,
+  "rules": ["multi_factor_auth", "session_timeout", "password_complexity"],
+  "effectiveDate": "2025-02-01T00:00:00",
+  "expirationDate": "2026-02-01T00:00:00"
+}
+###
+
+GET http://localhost:6000/api/governance/policies
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies?status=ACTIVE
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies?type=SECURITY
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies?search=data
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies/POL-003
+Accept: application/json
+###
+PUT http://localhost:6000/api/governance/policies/1
+Content-Type: application/json
+
+{
+  "title": "Updated Title",
+  "description": "Updated description",
+  "type": "SECURITY",
+  "priority": 2
+}
+###
+DELETE http://localhost:6000/api/governance/policies/1
+Accept: application/json
+###
+
+POST http://localhost:6000/api/governance/policies/compliance/check
+Content-Type: application/json
+
+{
+  "entityId": "entity-123",
+  "entityType": "PROJECT",
+  "policyCode": "POL-001"
+}
+###
+
+GET http://localhost:6000/api/governance/policies/compliance/status/POL-001
+Accept: application/json
+###
+
+PATCH http://localhost:6000/api/governance/policies/1/activate
+Accept: application/json
+###
+PATCH http://localhost:6000/api/governance/policies/1/deactivate
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies/1
+Accept: application/json
+###
+
+GET http://localhost:6000/api/governance/policies/types
+Accept: application/json
+###
+GET http://localhost:6000/api/governance/policies/statuses
+Accept: application/json
